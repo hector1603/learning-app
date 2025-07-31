@@ -1,0 +1,28 @@
+<div class="course-container">
+    <h2>Detalles del Curso</h2>
+
+    <div class="subject-info">
+            <strong>ID:</strong> {{ course.id }}<br>
+            <strong>Curso:</strong> {{ course.name }}
+    </div>
+
+    <h3>Lista de Estudiantes</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Identificación</th>
+                <th>Nombre</th>
+                <th>Apellido</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let student of course.students">
+                <td>{{ student.id }}</td>
+                <td>{{ student.identification }}</td>
+                <td>{{ student.name }}</td>
+                <td>{{ student.surname }}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

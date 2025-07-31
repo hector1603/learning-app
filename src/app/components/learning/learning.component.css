@@ -1,0 +1,39 @@
+.course-container {
+    width: 80%;
+    margin: auto;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+h2, h3 {
+    text-align: center;
+    color: #333;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+}
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background-color: #007BFF;
+    color: white;
+}
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+tr:hover {
+    background-color: #e9ecef;
+}
+.subject-info {
+    background-color: #f2f2f2;
+    padding: 1rem;
+    border-radius: 3px;
+    margin-bottom: 1rem;
+}
